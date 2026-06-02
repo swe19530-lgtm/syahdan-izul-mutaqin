@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<!-- saved from url=(0055)file:///C:/Users/User/Documents/X-A/toto%20ganteng.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Syahdan</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(to bottom, #0f172a, #1e293b);
+      color:white;
+      scroll-behavior:smooth;
+    }
+
+    header{
+      background:#0ea5e9;
+      padding:20px;
+      position:sticky;
+      top:0;
+      z-index:100;
+      box-shadow:0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:yellow;
+    }
+
+    section{
+      min-height:100vh;
+      padding:80px 10%;
+    }
+
+    h1,h2{
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    /* HOME */
+    .home{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background: linear-gradient(135deg, #0ea5e9, #1e293b);
+      position:relative;
+    }
+
+    .home-content{
+      position:relative;
+      z-index:2;
+    }
+
+    .profile{
+      width:180px;
+      height:180px;
+      border-radius:50%;
+      border:5px solid #38bdf8;
+      object-fit:cover;
+      margin-bottom:20px;
+    }
+
+    .quote{
+      font-size:22px;
+      margin-top:15px;
+      color:#facc15;
+    }
+
+    /* BIODATA */
+    .bio-table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+    }
+
+    .bio-table td{
+      border:1px solid #38bdf8;
+      padding:15px;
+    }
+
+    /* SKILL */
+    .skill{
+      margin-bottom:20px;
+    }
+
+    .bar{
+      background:#334155;
+      border-radius:20px;
+      overflow:hidden;
+    }
+
+    .fill{
+      padding:10px;
+      background:#38bdf8;
+      text-align:right;
+      font-weight:bold;
+    }
+
+    /* PORTFOLIO */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#1e293b;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.5);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card h3{
+      padding:15px;
+      text-align:center;
+    }
+
+    /* KONTAK */
+    .contact p{
+      margin:15px 0;
+      font-size:20px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#0d1ca0;
+      border-top:2px solid #38bdf8;
+    }
+
+    @media(max-width:768px){
+      nav{
+        flex-wrap:wrap;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="file:///C:/Users/User/Documents/X-A/toto%20ganteng.html#home">Home</a>
+      <a href="file:///C:/Users/User/Documents/X-A/toto%20ganteng.html#biodata">Biodata</a>
+      <a href="file:///C:/Users/User/Documents/X-A/toto%20ganteng.html#skill">Skill</a>
+      <a href="file:///C:/Users/User/Documents/X-A/toto%20ganteng.html#portfolio">Portofolio</a>
+      <a href="file:///C:/Users/User/Documents/X-A/toto%20ganteng.html#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <img src="c:\Users\User\Documents\X-A\Folder 1\profil.jpeg" class="profile">
+      <h1>WILUJEUNG SUMPING SYAHDAN IZUL MUTAQIN</h1>
+      <p class="quote">"LAKI-LAKI DILARANG MENYERAH."</p>
+    </div>
+  </section>
+
+  <!-- BIODATA -->
+  <section id="biodata">
+    <h2>Biodata</h2>
+
+    <table class="bio-table">
+      <tbody><tr>
+        <td>Nama</td>
+        <td>SYAHDAN IZUL MUTAQIN</td>
+      </tr>
+
+      <tr>
+        <td>Kelas</td>
+        <td>10 A TKJ</td>
+      </tr>
+
+      <tr>
+        <td>Jurusan</td>
+        <td>Teknik Komputer Jaringan</td>
+      </tr>
+
+      <tr>
+        <td>Hobi</td>
+        <td>Volly</td>
+      </tr>
+
+      <tr>
+        <td>Cita-cita</td>
+        <td>Atlit</td>
+      </tr>
+    </tbody></table>
+  </section>
+
+  <!-- SKILL -->
+  <section id="skill">
+    <h2>Skill</h2>
+
+    <div class="skill">
+      <p>VOLYY</p>
+      <div class="bar">
+        <div class="fill" style="width:85%">85%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>MAEN BUSSID</p>
+      <div class="bar">
+        <div class="fill" style="width:75%">75%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>BENERIN MOTOR</p>
+      <div class="bar">
+        <div class="fill" style="width:70%">70%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>PRIPAYER</p>
+      <div class="bar">
+        <div class="fill" style="width:95%">95%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>STENDINGAN</p>
+      <div class="bar">
+        <div class="fill" style="width:50%">50%</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <h2>Portofolio</h2>
+
+    <div class="gallery">
+
+      <div class="card">
+        <img src="c:\Users\User\Documents\X-A\Folder 1\volly.jpeg">
+        <h3>Foto Kegiatan Volly</h3>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\User\Documents\X-A\Folder 1\kegiatan.jpeg">
+        <h3>Project Sekolah</h3>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\User\Documents\X-A\Folder 1\gunung.jpeg">
+        <h3>Gunung</h3>
+      </div>
+
+      <div class="card">
+        <img src="c:\Users\User\Documents\X-A\Folder 1\game.jpeg">
+        <h3>Game</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+    <h2>Kontak</h2>
+
+    <div class="contact">
+      <p>Email : sahawe@gmail.com</p>
+      <p>Instagram : @roberttotoh</p>
+      <p>WhatsApp : 08xxxxxxxxxx</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Portfolio Syahdan Izul Mutaqin</p>
+  </footer>
+
+
+</body></html>
